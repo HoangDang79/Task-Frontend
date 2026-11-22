@@ -4,45 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6019f35b-d251-42b8-a494-ba5672e933f8" name="Changes" comment="Ordnerstruktur organisieren">
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/.editorconfig" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/.gitattributes" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/.oxlintrc.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/.prettierrc.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/.vscode/extensions.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/env.d.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/eslint.config.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/index.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/package-lock.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/package.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/public/favicon.ico" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/src/App.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/src/assets/base.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/src/assets/logo.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/src/assets/main.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/src/components/HelloWorld.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/src/components/TaskList.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/src/components/TheWelcome.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/src/components/WelcomeItem.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/src/components/__tests__/HelloWorld.spec.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/src/components/icons/IconCommunity.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/src/components/icons/IconDocumentation.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/src/components/icons/IconEcosystem.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/src/components/icons/IconSupport.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/src/components/icons/IconTooling.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/src/main.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/src/router/index.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/src/views/AboutView.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/src/views/HomeView.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/tsconfig.app.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/tsconfig.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/tsconfig.node.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/tsconfig.vitest.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/vite.config.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task-Frontend/vitest.config.ts" beforeDir="false" />
+    <list default="true" id="6019f35b-d251-42b8-a494-ba5672e933f8" name="Changes" comment="Ordnerstruktur organisieren 2">
+      <change afterPath="$PROJECT_DIR$/.env.development" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.env.production" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/TaskList.vue" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/TaskList.vue" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -84,23 +50,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0259162358070033" />
-      <entry key="MS500" value="1.4848144960664516" />
-      <entry key="S2" value="2.3149955584451885" />
-      <entry key="S5" value="4.431802832980942" />
-      <entry key="S10" value="7.077006153129333" />
-      <entry key="S30" value="11.426750195466612" />
-      <entry key="S60" value="13.377940142591765" />
-      <entry key="M2" value="14.588967176219903" />
-      <entry key="M5" value="15.52139769927892" />
-      <entry key="M10" value="16.963002465674293" />
-      <entry key="M15" value="19.264087566001223" />
-      <entry key="M30" value="26.35429452749759" />
-      <entry key="H1" value="34.790050967763335" />
-      <entry key="H2" value="41.58266023611539" />
-      <entry key="H4" value="46.26669029890616" />
-      <entry key="D1" value="52.89240258539292" />
-      <entry key="W1" value="60.15556757771857" />
+      <entry key="MS100" value="1.0000000043389707" />
+      <entry key="MS500" value="1.0212557946928644" />
+      <entry key="S2" value="1.395063429176079" />
+      <entry key="S5" value="2.5250724141516345" />
+      <entry key="S10" value="6.424956412128587" />
+      <entry key="S30" value="22.17841274667723" />
+      <entry key="S60" value="33.786689100296094" />
+      <entry key="M2" value="42.60999706592965" />
+      <entry key="M5" value="50.380029930087794" />
+      <entry key="M10" value="56.25668436200691" />
+      <entry key="M15" value="60.57849524454454" />
+      <entry key="M30" value="70.4901976891457" />
+      <entry key="H1" value="82.01378028706785" />
+      <entry key="H2" value="91.72857668749886" />
+      <entry key="H4" value="98.50510095418899" />
+      <entry key="D1" value="107.35684448539581" />
+      <entry key="W1" value="115.06861421245024" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -112,33 +78,33 @@
       <entry key="S60" value="0.0" />
       <entry key="M2" value="0.0" />
       <entry key="M5" value="0.0" />
-      <entry key="M10" value="8.761007133762165E-304" />
-      <entry key="M15" value="1.153304499928019E-202" />
-      <entry key="M30" value="1.518573964640795E-101" />
-      <entry key="H1" value="5.510870552309967E-51" />
-      <entry key="H2" value="1.0498370895146554E-25" />
-      <entry key="H4" value="4.582211764477007E-13" />
-      <entry key="D1" value="0.01564482627339338" />
-      <entry key="W1" value="1.000181164038591" />
+      <entry key="M10" value="2.143930878159205E-304" />
+      <entry key="M15" value="4.512132213506425E-203" />
+      <entry key="M30" value="9.498496453420464E-102" />
+      <entry key="H1" value="4.35842590628749E-51" />
+      <entry key="H2" value="9.336339605246066E-26" />
+      <entry key="H4" value="4.3211816222677855E-13" />
+      <entry key="D1" value="0.015492635586966402" />
+      <entry key="W1" value="0.9987853879875145" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9978625023882729" />
-      <entry key="MS500" value="1.4766080442872873" />
-      <entry key="S2" value="2.3117317600491747" />
-      <entry key="S5" value="4.42722541786966" />
-      <entry key="S10" value="7.067177550684828" />
-      <entry key="S30" value="11.413338710863009" />
-      <entry key="S60" value="13.368057978749418" />
-      <entry key="M2" value="14.582943316775177" />
-      <entry key="M5" value="15.518484074099627" />
-      <entry key="M10" value="16.960766948186425" />
-      <entry key="M15" value="19.261891309689776" />
-      <entry key="M30" value="26.35229794695035" />
-      <entry key="H1" value="34.788587587493566" />
-      <entry key="H2" value="41.581755828055854" />
-      <entry key="H4" value="46.26618484642654" />
-      <entry key="D1" value="52.90795405691975" />
-      <entry key="W1" value="61.15572984637793" />
+      <entry key="MS100" value="0.2871745927143467" />
+      <entry key="MS500" value="0.8000407372586023" />
+      <entry key="S2" value="1.3326129259182704" />
+      <entry key="S5" value="2.487815224103306" />
+      <entry key="S10" value="6.383581221114737" />
+      <entry key="S30" value="22.145400342381215" />
+      <entry key="S60" value="33.765262861043006" />
+      <entry key="M2" value="42.5976833346667" />
+      <entry key="M5" value="50.37448379310944" />
+      <entry key="M10" value="56.25336977187954" />
+      <entry key="M15" value="60.57577220881092" />
+      <entry key="M30" value="70.48800741594114" />
+      <entry key="H1" value="82.0121497958137" />
+      <entry key="H2" value="91.72753520885922" />
+      <entry key="H4" value="98.50450555431921" />
+      <entry key="D1" value="107.3722248629667" />
+      <entry key="W1" value="116.06737790070493" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -166,7 +132,7 @@
     "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "ts.external.directory.path": "/Users/Hoangi/Downloads/Task-Frontend/Task-Frontend/node_modules/typescript/lib"
+    "ts.external.directory.path": "/Users/Hoangi/Downloads/Task-Frontend/node_modules/typescript/lib"
   },
   "keyToStringList": {
     "vue.recent.templates": [
@@ -215,6 +181,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Vue und Frontend" />
     <MESSAGE value="Ordnerstruktur organisieren" />
-    <option name="LAST_COMMIT_MESSAGE" value="Ordnerstruktur organisieren" />
+    <MESSAGE value="Ordnerstruktur organisieren 2" />
+    <option name="LAST_COMMIT_MESSAGE" value="Ordnerstruktur organisieren 2" />
   </component>
 </project>

@@ -1,19 +1,30 @@
 <script setup lang="ts">
-import { ref } from 'vue'
+import { ref, onMounted } from 'vue'
 
 interface Task {
-  id: number
   title: string
+  description: string
   deadline: string
-  completed: boolean
+  done: boolean
 }
 
-const tasks = ref<Task[]>([
-  { id: 1, title: 'Spring Boot Backend testen (M1)', deadline: '2026-10-31', completed: true },
-  { id: 2, title: 'Vue.js Projekt erstellen (M2)', deadline: '2026-11-09', completed: true },
-  { id: 3, title: '(M3) Aufgabe erstellen', deadline: '2026-11-14', completed: false },
-  { id: 4, title: 'laptop reparieren lassen', deadline: '2026-11-17', completed: false }
-])
+const tasks = ref<Task[]>([])
+
+function loadTasks() {
+  const baseUrl = import.meta.env.VITE_BACKEND_BASE_URL
+  const endpoint = baseUrl + '/tasks'
+
+  fetch(endpoint)
+      .then(response => response.json())
+      .then((result: Task[]) => {
+        tasks.value = result
+      })
+      .catch(error => console.log('error', error))
+}
+
+onMounted(() => {
+  loadTasks()
+})
 </script>
 
 <template>
@@ -22,18 +33,19 @@ const tasks = ref<Task[]>([
 
     <ul>
       <li
-        v-for="task in tasks"
-        :key="task.id"
-        :style="{
-          borderColor: task.completed ? '#28a745' : '#dc3545',
-          backgroundColor: task.completed ? '#ecd9ce' : '#fff1ed'
+          v-for="task in tasks"
+          :key="task.title"
+          :style="{
+          borderColor: task.done ? '#28a745' : '#dc3545',
+          backgroundColor: task.done ? '#ecd9ce' : '#fff1ed'
         }"
       >
         <div class="task-details">
           <strong>{{ task.title }}</strong>
+          <span class="deadline">{{ task.description }}</span>
           <span class="deadline">Fällig bis: {{ task.deadline }}</span>
         </div>
-        <span class="status">{{ task.completed ? '✅' : '❌' }}</span>
+        <span class="status">{{ task.done ? '✅' : '❌' }}</span>
       </li>
     </ul>
   </div>
