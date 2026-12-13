@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6019f35b-d251-42b8-a494-ba5672e933f8" name="Changes" comment="Ordnerstruktur organisieren 2">
-      <change afterPath="$PROJECT_DIR$/.env.development" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.env.production" afterDir="false" />
+    <list default="true" id="6019f35b-d251-42b8-a494-ba5672e933f8" name="Changes" comment="Backend verbindung + logik änderung">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/components/TaskList.vue" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/TaskList.vue" afterDir="false" />
     </list>
@@ -14,9 +12,6 @@
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
-  </component>
-  <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="45" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -50,23 +45,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000043389707" />
-      <entry key="MS500" value="1.0212557946928644" />
-      <entry key="S2" value="1.395063429176079" />
-      <entry key="S5" value="2.5250724141516345" />
-      <entry key="S10" value="6.424956412128587" />
-      <entry key="S30" value="22.17841274667723" />
-      <entry key="S60" value="33.786689100296094" />
-      <entry key="M2" value="42.60999706592965" />
-      <entry key="M5" value="50.380029930087794" />
-      <entry key="M10" value="56.25668436200691" />
-      <entry key="M15" value="60.57849524454454" />
-      <entry key="M30" value="70.4901976891457" />
-      <entry key="H1" value="82.01378028706785" />
-      <entry key="H2" value="91.72857668749886" />
-      <entry key="H4" value="98.50510095418899" />
-      <entry key="D1" value="107.35684448539581" />
-      <entry key="W1" value="115.06861421245024" />
+      <entry key="MS100" value="1.0730138544354089" />
+      <entry key="MS500" value="1.942704672844893" />
+      <entry key="S2" value="3.598653714095458" />
+      <entry key="S5" value="5.212480697264635" />
+      <entry key="S10" value="6.760727776226295" />
+      <entry key="S30" value="8.632930481429234" />
+      <entry key="S60" value="9.27159878461171" />
+      <entry key="M2" value="9.623771203605571" />
+      <entry key="M5" value="9.846510928364324" />
+      <entry key="M10" value="9.922746335680145" />
+      <entry key="M15" value="9.948383699917919" />
+      <entry key="M30" value="9.974134740888188" />
+      <entry key="H1" value="9.987053059235981" />
+      <entry key="H2" value="9.99352294756443" />
+      <entry key="H4" value="9.996760579024325" />
+      <entry key="D1" value="11.647159177902136" />
+      <entry key="W1" value="73.36076057616513" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -78,33 +73,33 @@
       <entry key="S60" value="0.0" />
       <entry key="M2" value="0.0" />
       <entry key="M5" value="0.0" />
-      <entry key="M10" value="2.143930878159205E-304" />
-      <entry key="M15" value="4.512132213506425E-203" />
-      <entry key="M30" value="9.498496453420464E-102" />
-      <entry key="H1" value="4.35842590628749E-51" />
-      <entry key="H2" value="9.336339605246066E-26" />
-      <entry key="H4" value="4.3211816222677855E-13" />
-      <entry key="D1" value="0.015492635586966402" />
-      <entry key="W1" value="0.9987853879875145" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="8.09036664205406E-189" />
+      <entry key="H1" value="1.2719977311403017E-94" />
+      <entry key="H2" value="1.5949790216294057E-47" />
+      <entry key="H4" value="5.647960981010888E-24" />
+      <entry key="D1" value="2.3777900216363833E-4" />
+      <entry key="W1" value="0.5499664641362365" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.2871745927143467" />
-      <entry key="MS500" value="0.8000407372586023" />
-      <entry key="S2" value="1.3326129259182704" />
-      <entry key="S5" value="2.487815224103306" />
-      <entry key="S10" value="6.383581221114737" />
-      <entry key="S30" value="22.145400342381215" />
-      <entry key="S60" value="33.765262861043006" />
-      <entry key="M2" value="42.5976833346667" />
-      <entry key="M5" value="50.37448379310944" />
-      <entry key="M10" value="56.25336977187954" />
-      <entry key="M15" value="60.57577220881092" />
-      <entry key="M30" value="70.48800741594114" />
-      <entry key="H1" value="82.0121497958137" />
-      <entry key="H2" value="91.72753520885922" />
-      <entry key="H4" value="98.50450555431921" />
-      <entry key="D1" value="107.3722248629667" />
-      <entry key="W1" value="116.06737790070493" />
+      <entry key="MS100" value="0.14331033845731067" />
+      <entry key="MS500" value="1.5289315028888786" />
+      <entry key="S2" value="3.472066254700439" />
+      <entry key="S5" value="5.158570203368958" />
+      <entry key="S10" value="6.732648306828246" />
+      <entry key="S30" value="8.62315328264735" />
+      <entry key="S60" value="9.266640662770982" />
+      <entry key="M2" value="9.621273075789944" />
+      <entry key="M5" value="9.845506865472466" />
+      <entry key="M10" value="9.92224348174238" />
+      <entry key="M15" value="9.948048279629832" />
+      <entry key="M30" value="9.973966938187742" />
+      <entry key="H1" value="9.986969134672929" />
+      <entry key="H2" value="9.993480979470453" />
+      <entry key="H4" value="9.996739593523056" />
+      <entry key="D1" value="11.64739173619691" />
+      <entry key="W1" value="73.91071459197444" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -118,6 +113,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -132,7 +128,7 @@
     "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "ts.external.directory.path": "/Users/Hoangi/Downloads/Task-Frontend/node_modules/typescript/lib"
+    "ts.external.directory.path": "/Applications/IntelliJ IDEA.app/Contents/plugins/javascript-plugin/jsLanguageServicesImpl/external"
   },
   "keyToStringList": {
     "vue.recent.templates": [
@@ -182,6 +178,7 @@
     <MESSAGE value="Vue und Frontend" />
     <MESSAGE value="Ordnerstruktur organisieren" />
     <MESSAGE value="Ordnerstruktur organisieren 2" />
-    <option name="LAST_COMMIT_MESSAGE" value="Ordnerstruktur organisieren 2" />
+    <MESSAGE value="Backend verbindung + logik änderung" />
+    <option name="LAST_COMMIT_MESSAGE" value="Backend verbindung + logik änderung" />
   </component>
 </project>
