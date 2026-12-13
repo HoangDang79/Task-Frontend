@@ -35,11 +35,12 @@ function createTask() {
   isSaving.value = true
   errorMessage.value = ''
 
-  const payload: Task = {
+  const payload = {
     title: newTitle.value.trim(),
     description: newDescription.value.trim(),
     deadline: newDeadline.value,
-    done: newDone.value
+    done: newDone.value,
+    isDone: newDone.value
   }
 
   fetch(baseUrl + '/tasks', {
